@@ -1,6 +1,6 @@
 # Introducción al Sistema de Automatización para Monitoreo de Niveles en Tanques de Líquidos
 
-## Visión General del Proyecto
+## Visión General del Taller
 
 Esta documentación detalla una solución de automatización industrial desarrollada para monitorear los niveles de líquidos químicos en tanques, con el objetivo principal de reducir el consumo de energía y el desperdicio de líquidos.  
 El sistema deberá controladores lógicos programables (PLCs) programados con lógica de escalera (LD) para crear un sistema eficiente de monitoreo y control.

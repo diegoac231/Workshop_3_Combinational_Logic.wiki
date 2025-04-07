@@ -14,7 +14,7 @@ El monitoreo manual de tanques de líquidos químicos presenta los siguientes pr
 - Potenciales riesgos de seguridad por gestión incorrecta de niveles de líquido  
 - Error humano en la lectura y respuesta a los niveles del tanque  
 
-## Objetivos del Proyecto
+## Objetivos del Taller
 
 - Diseñar e implementar un sistema automatizado de monitoreo para tanques de líquidos químicos  
 - Desarrollar una interfaz(HMI) intuitiva utilizando **CODESYS**  
